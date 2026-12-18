@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-Vite prints the local URL after startup. Run the available checks with:
+The dev server uses `http://localhost:5174/`. Run the available checks with:
 
 ```powershell
 npm run lint
